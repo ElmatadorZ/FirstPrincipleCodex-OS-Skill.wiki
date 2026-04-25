@@ -64,7 +64,6 @@ Compress last:  L0 Reality Anchor
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Overview</h1>
-<p><a href="https://github.com/ElmatadorZ/FirstPrincipleCodex-OS-Skill/wiki">← Back to Home</a></p>
 <hr>
 <h2>What FPCOS Is</h2>
 <p><strong>First Principle Codex OS (FPCOS)</strong> is a shared cognitive base layer — an epistemological OS that any Claude Skill can inherit. It provides a six-layer verification pipeline that runs before any domain-specific reasoning produces output.</p>
@@ -132,8 +131,6 @@ Certainty implied without evidence | L5 Synthesis — confidence field mandatory
 <li>[[Child-Skills]] — All skills built on FPCOS</li>
 </ul>
 <hr>
-<p><a href="https://github.com/ElmatadorZ/FirstPrincipleCodex-OS-Skill/wiki">← Back to Home</a></p></body></html><!--EndFragment-->
-</body>
 </html># Overview
 
 ---
