@@ -217,4 +217,38 @@ Every skill above inherits L0, L1, L4, L5 from FPCOS. None can remove them.
 
 ---
 
+
+**Introduction**
+- [[Overview]]
+- [[Why-Hallucination-Is-Not-A-Bug]]
+- [[Compound-Genius-Principle]]
+
+**The Pipeline**
+- [[Pipeline-Overview]]
+- [[L0-Reality-Anchor]]
+- [[L1-Axiom-Gate]]
+- [[L2-System-Lens]]
+- [[L3-Compound-Mind]]
+- [[L4-Shadow-Gate]]
+- [[L5-Synthesis]]
+
+**Reference Protocols**
+- [[Kalama10]]
+- [[Ariya4]]
+- [[Shadow-Gate-Deep]]
+- [[Compound-Mind-Patterns]]
+- [[Anti-Hallucination-Map]]
+
+**Building on FPCOS**
+- [[Skill-Interface-Contract]]
+- [[Skill-Inheritance-Guide]]
+- [[Child-Skills]]
+- [[Anti-Patterns]]
+- [[Extension-Rules]]
+
+**Reference**
+- [[File-Structure]]
+- [[Changelog]]
+- [[License]]
+
 [[← Back to Home](https://github.com/ElmatadorZ/FirstPrincipleCodex-OS-Skill/wiki)](Home)
