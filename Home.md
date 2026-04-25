@@ -64,7 +64,7 @@ Compress last:  L0 Reality Anchor
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Overview</h1>
-<p><a href="https://claude.ai/chat/Home">← Back to Home</a></p>
+<p><a href="https://github.com/ElmatadorZ/FirstPrincipleCodex-OS-Skill/wiki">← Back to Home</a></p>
 <hr>
 <h2>What FPCOS Is</h2>
 <p><strong>First Principle Codex OS (FPCOS)</strong> is a shared cognitive base layer — an epistemological OS that any Claude Skill can inherit. It provides a six-layer verification pipeline that runs before any domain-specific reasoning produces output.</p>
