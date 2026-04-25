@@ -132,11 +132,9 @@ Certainty implied without evidence | L5 Synthesis — confidence field mandatory
 <li>[[Child-Skills]] — All skills built on FPCOS</li>
 </ul>
 <hr>
-<p><a href="https://claude.ai/chat/Home">← Back to Home</a></p></body></html><!--EndFragment-->
+<p><a href="https://github.com/ElmatadorZ/FirstPrincipleCodex-OS-Skill/wiki">← Back to Home</a></p></body></html><!--EndFragment-->
 </body>
 </html># Overview
-
-[[← Back to Home](https://claude.ai/chat/Home)](Home)
 
 ---
 
@@ -219,4 +217,4 @@ Every skill above inherits L0, L1, L4, L5 from FPCOS. None can remove them.
 
 ---
 
-[[← Back to Home](https://claude.ai/chat/Home)](Home)
+[[← Back to Home](https://github.com/ElmatadorZ/FirstPrincipleCodex-OS-Skill/wiki)](Home)
