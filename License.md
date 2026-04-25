@@ -68,7 +68,7 @@ Child skills built on FPCOS | Same terms | Required
 <hr>
 <h2>Contact</h2>
 <p><strong>Bunyawat Dechanon (ElmatadorZ)</strong>
-Email: judgment007@gmail.com
+Email:  judgment007@gmail.com
 GitHub: ElmatadorZ</p>
 <hr>
 <h2>Attribution Chain for Child Skills</h2>
