@@ -248,4 +248,3 @@ Every skill above inherits L0, L1, L4, L5 from FPCOS. None can remove them.
 - [[Changelog]]
 - [[License]]
 
-[[← Back to Home](https://github.com/ElmatadorZ/FirstPrincipleCodex-OS-Skill/wiki)](Home)
