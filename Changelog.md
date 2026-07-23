@@ -46,7 +46,7 @@
 </ul>
 <p><strong>License:</strong></p>
 <ul>
-<li>Open Cognitive License v1.0</li>
+<li>Apache-2.0</li>
 </ul>
 <hr>
 <h2>Versioning Policy</h2>
@@ -107,7 +107,7 @@ All notable changes to First Principle Codex OS are documented here. Format foll
 - `fpcos-research-example.MD` — Research skill inheritance example
 
 **License:**
-- Open Cognitive License v1.0
+- Apache-2.0
 
 ---
 

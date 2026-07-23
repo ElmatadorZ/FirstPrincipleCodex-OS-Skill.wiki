@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>First Principle Codex OS — Wiki</h1>
 <blockquote>
-<p><strong>Version:</strong> 1.0 &nbsp;|&nbsp; <strong>Author:</strong> Bunyawat Dechanon (ElmatadorZ) &nbsp;|&nbsp; <strong>License:</strong> Open Cognitive License v1.0</p>
+<p><strong>Version:</strong> 1.0 &nbsp;|&nbsp; <strong>Author:</strong> Bunyawat Dechanon (ElmatadorZ) &nbsp;|&nbsp; <strong>License:</strong> Apache-2.0</p>
 </blockquote>
 <hr>
 <blockquote>
@@ -26,7 +26,7 @@ Property | Value
 -- | --
 Version | 1.0
 Author | Bunyawat Dechanon (ElmatadorZ)
-License | Open Cognitive License v1.0
+License | Apache-2.0
 Pipeline layers | 6 (L0–L5)
 Non-removable layers | 4 (L0, L1, L4, L5)
 Shadow Gate protocols | 5 (all mandatory)

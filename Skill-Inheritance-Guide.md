@@ -15,7 +15,7 @@ base_os_version: "1.0"
 description: |
   Your skill description.
   Built on FPCOS v1.0 by Bunyawat Dechanon (ElmatadorZ).
-license: "Open Cognitive License v1.0"
+license: "Apache-2.0"
 ---
 </code></pre>
 <p>The <code>base_os</code> and <code>base_os_version</code> fields bind your skill to the [[Skill-Interface-Contract]].</p>
@@ -93,7 +93,7 @@ Compress last:  L0 Reality Anchor
 <p>Every output-facing description of your skill must include:</p>
 <pre><code>Built on First Principle Codex OS v1.0
 by Bunyawat Dechanon (ElmatadorZ)
-License: Open Cognitive License v1.0
+License: Apache-2.0
 </code></pre>
 <hr>
 <h2>Anti-Patterns to Avoid</h2>
@@ -141,7 +141,7 @@ base_os_version: "1.0"
 description: |
   Your skill description.
   Built on FPCOS v1.0 by Bunyawat Dechanon (ElmatadorZ).
-license: "Open Cognitive License v1.0"
+license: "Apache-2.0"
 ---
 ```
 
@@ -255,7 +255,7 @@ Every output-facing description of your skill must include:
 ```
 Built on First Principle Codex OS v1.0
 by Bunyawat Dechanon (ElmatadorZ)
-License: Open Cognitive License v1.0
+License: Apache-2.0
 ```
 
 ---

@@ -14,7 +14,8 @@ Complete directory map of the First Principle Codex OS repository.
 first-principle-codex-os/
 ├── SKILL.md                          # Main skill file — copy this to create Claude Skill
 ├── README.md                         # Repository overview with badges
-├── LICENSE.md                        # Open Cognitive License v1.0 — full terms
+├── LICENSE                           # Apache-2.0 — full terms
+├── NOTICE                            # attribution & naming
 ├── CHANGELOG.md                      # Version history and roadmap
 ├── CONTRIBUTING.md                   # Contribution guidelines
 │
